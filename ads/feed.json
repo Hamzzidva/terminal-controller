@@ -1,0 +1,12 @@
+{
+ "_설명": "Terminal Controller 광고 목록 — 앱이 10분마다 받아 씀. slots[0]=위 칸(하우스 광고), slots[1]=아래 칸(비우면 '광고 문의'). 자동 광고망 승인 뒤 여기만 바꾸면 됨.",
+ "rotateSec": 20,
+ "slots": [
+  [
+   { "type": "web", "src": "https://hamzzidva.github.io/terminal-controller/ads/banner.html?m=review", "link": "https://apps.microsoft.com/detail/9NZBNQV75ZHB", "alt": "Terminal Controller — Microsoft Store", "height": 40 },
+   { "type": "web", "src": "https://hamzzidva.github.io/terminal-controller/ads/banner.html?m=loop", "link": "https://apps.microsoft.com/detail/9NZBNQV75ZHB", "alt": "Terminal Controller — 목표까지 반복", "height": 40 },
+   { "type": "web", "src": "https://hamzzidva.github.io/terminal-controller/ads/banner.html?m=phone", "link": "https://apps.microsoft.com/detail/9NZBNQV75ZHB", "alt": "Terminal Controller — 휴대폰 앱 준비 중", "height": 40 }
+  ],
+  []
+ ]
+}
