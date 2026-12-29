@@ -3,7 +3,7 @@
 <title>Terminal Controller</title>
 <style>
 html,body{margin:0;height:100%;overflow:hidden;background:#1b1d24;font-family:"Segoe UI","Malgun Gothic",system-ui,sans-serif}
-.b{box-sizing:border-box;height:100%;display:flex;align-items:center;gap:10px;padding:6px 12px;color:#eef0f5;
+.b{box-sizing:border-box;height:100%;display:flex;align-items:center;gap:10px;padding:6px 34px 6px 12px;color:#eef0f5;
 background:linear-gradient(110deg,var(--a),var(--b));position:relative}
 .b:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.18) 45%,transparent 60%);background-size:250% 100%;animation:sh 4.5s ease-in-out infinite}
 @keyframes sh{0%{background-position:120% 0}60%,100%{background-position:-60% 0}}
@@ -14,11 +14,11 @@ background:linear-gradient(110deg,var(--a),var(--b));position:relative}
 <script>
 // 하우스 광고 (Terminal Controller 자체 홍보) — ?m=review|loop|phone · 화면 언어(영어/한국어)에 맞춰 글이 바뀜
 var M={
- review:{i:"⭐",a:"#3a2f6b",b:"#7a3f8f",ko:["마음에 드셨나요? 별점을 남겨 주세요","Microsoft Store 리뷰가 큰 힘이 됩니다"],en:["Enjoying Terminal Controller?","A Microsoft Store review helps a lot"]},
+ review:{i:"⭐",a:"#3a2f6b",b:"#7a3f8f",ko:["별점을 남겨 주세요","Microsoft Store 리뷰가 큰 힘이 됩니다"],en:["Enjoying Terminal Controller?","A Microsoft Store review helps a lot"]},
  loop:{i:"🔁",a:"#123a4a",b:"#1f6a5a",ko:["목표까지 반복 · 작업 흐름","목표만 적으면 통과할 때까지 알아서 진행"],en:["Repeat until goal · Task flows","Set a goal and let it run until it passes"]},
  phone:{i:"📱",a:"#4a2a14",b:"#8a4a1c",ko:["휴대폰 앱 준비 중","곧 Google Play 에서 PC 대화를 이어 보세요"],en:["Phone app coming soon","Continue your PC chats on Android, soon on Google Play"]}
 };
-var q=(location.search.match(/[?&]m=([a-z]+)/)||[])[1],m=M[q]||M.review,en=!/^ko/i.test(navigator.language||"");
+var q=(location.search.match(/[?&]m=([a-z]+)/)||[])[1],m=M[q]||M.review,L=(location.search.match(/[?&]tclang=(ko|en)/)||[])[1],en=L?L==="en":!/^ko/i.test(navigator.language||"");
 document.getElementById("b").style.setProperty("--a",m.a);document.getElementById("b").style.setProperty("--b",m.b);
 document.getElementById("i").textContent=m.i;var t=en?m.en:m.ko;document.getElementById("h").textContent=t[0];document.getElementById("s").textContent=t[1];
 </script></body></html>
